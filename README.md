@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛡️ JobGuard – AI for Fraudulent Job & Internship Detection (AI BuildFest 2026, PS 01)
 
 **Hybrid detector:** a trained TF-IDF (word + char n-gram) Logistic Regression model **+** an India-specific rule engine
@@ -30,3 +31,6 @@ It is merged automatically with the synthetic India-specific data.
 
 ## Next steps
 Fine-tune MuRIL/DistilBERT on EMSCAD, add domain-age/WHOIS check, Hindi/Marathi UI, browser extension.
+=======
+# JobGuard
+>>>>>>> 9c0bef8b87f1321516162a821ec0a43c2f05cd82
